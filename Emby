@@ -25,7 +25,7 @@ DOMAIN-KEYWORD,yusen.c
 #这只猫
 DOMAIN-SUFFIX,eb.zzm.li
 DOMAIN-SUFFIX,vipdc.covh.eu.org
-DOMAIN-SUFFIX,ftp2.eu.org #播放地址
+DOMAIN-SUFFIX,ftp2.eu.org:8443
 
 #ETFLIX
 DOMAIN-SUFFIX,entertang.work
